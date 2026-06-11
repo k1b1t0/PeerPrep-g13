@@ -114,7 +114,9 @@ async function startWorker() {
 }
 
 async function main() {
-    startWorker()
+    if (process.env.NODE_ENV !== 'test') {
+        startWorker()
+    }
 }
 
 main()
