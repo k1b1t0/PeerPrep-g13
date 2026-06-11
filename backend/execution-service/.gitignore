@@ -7,3 +7,7 @@ npm-debug.log
 ag3/
 
 run_benchmark.sh
+
+run_benchmark1.sh
+run_evaluation.sh
+compile_results.js
