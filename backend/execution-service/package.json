@@ -18,6 +18,7 @@
     "axios": "^1.12.2"
   },
   "devDependencies": {
+    "acorn": "^8.16.0",
     "escomplex": "2.0.0-alpha",
     "jest": "^29.7.0",
     "nodemon": "^3.1.10"
